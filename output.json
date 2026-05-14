@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Jeevika",
+        "age": "21",
+        "roll": "101",
+        "department": "CSE",
+        "year": "3",
+        "email": "jeevika@gmail.com"
+    },
+    {
+        "name": "Rahul",
+        "age": "22",
+        "roll": "102",
+        "department": "IT",
+        "year": "4",
+        "email": "rahul@gmail.com"
+    },
+    {
+        "name": "Anu",
+        "age": "20",
+        "roll": "103",
+        "department": "ECE",
+        "year": "2",
+        "email": "anu@gmail.com"
+    },
+    {
+        "name": "Karthik",
+        "age": "23",
+        "roll": "104",
+        "department": "MECH",
+        "year": "4",
+        "email": "karthik@gmail.com"
+    },
+    {
+        "name": "Priya",
+        "age": "21",
+        "roll": "105",
+        "department": "CSE",
+        "year": "3",
+        "email": "priya@gmail.com"
+    },
+    {
+        "name": "Arun",
+        "age": "22",
+        "roll": "106",
+        "department": "EEE",
+        "year": "4",
+        "email": "arun@gmail.com"
+    },
+    {
+        "name": "Sneha",
+        "age": "20",
+        "roll": "107",
+        "department": "IT",
+        "year": "2",
+        "email": "sneha@gmail.com"
+    },
+    {
+        "name": "Vikram",
+        "age": "23",
+        "roll": "108",
+        "department": "CIVIL",
+        "year": "4",
+        "email": "vikram@gmail.com"
+    },
+    {
+        "name": "Divya",
+        "age": "21",
+        "roll": "109",
+        "department": "CSE",
+        "year": "3",
+        "email": "divya@gmail.com"
+    },
+    {
+        "name": "Manoj",
+        "age": "22",
+        "roll": "110",
+        "department": "ECE",
+        "year": "4",
+        "email": "manoj@gmail.com"
+    }
+]
